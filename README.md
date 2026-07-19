@@ -20,11 +20,9 @@
 
 </p>
 
----
-
 #  Project Overview
 
-The **Intelligent AI Lead Intelligence & Qualification Platform** is a complete end-to-end AI Automation solution developed during **Week 02 of the AI Automation Engineering learning journey**.
+The **Intelligent AI Lead Intelligence & Qualification Platform** is a complete end-to-end AI Automation solution developed during **AI Automation Engineering learning journey**.
 
 The platform simulates how modern AI Automation consultancies receive, analyze, prioritize, and manage incoming business leads through an intelligent workflow.
 
@@ -44,8 +42,6 @@ The solution integrates multiple technologies into one production-style automati
 
 The project was designed with a modular architecture so that additional business services can be integrated with minimal changes in the future.
 
----
-
 #  Key Features
 
 ##  Professional Lead Submission Portal
@@ -55,7 +51,6 @@ The project was designed with a modular architecture so that additional business
 - Professional SaaS-inspired design
 - Automatic workflow triggering
 
----
 
 ##  AI-Powered Lead Intelligence
 
@@ -65,8 +60,6 @@ The project was designed with a modular architecture so that additional business
 - AI recommendations
 - AI processing status tracking
 
----
-
 ##  Intelligent Workflow Automation
 
 - Production n8n workflow
@@ -74,8 +67,6 @@ The project was designed with a modular architecture so that additional business
 - Lead categorization
 - Priority assignment
 - Business workflow orchestration
-
----
 
 ##  SQLite Business Database
 
@@ -85,8 +76,6 @@ The project was designed with a modular architecture so that additional business
 - Duplicate lead prevention
 - Historical business records
 
----
-
 ##  Business Intelligence Dashboard
 
 - Live business metrics
@@ -95,16 +84,12 @@ The project was designed with a modular architecture so that additional business
 - Latest leads table
 - Reporting module
 
----
-
 ##  Automated Email Notifications
 
 - Customer confirmation email
 - Internal team notification
 - Dynamic email generation
 - Professional email templates
-
----
 
 ##  Business Reporting
 
@@ -113,8 +98,6 @@ The project was designed with a modular architecture so that additional business
 - Priority Analytics
 - Workflow Metrics
 - Activity History
-
----
 
 #  Technology Stack
 
@@ -129,20 +112,16 @@ The project was designed with a modular architecture so that additional business
 | CSS3 | Responsive Styling |
 | JavaScript | Dashboard Interactivity |
 | Chart.js | Business Analytics |
-| JSON | Data Exchange |
 | REST API | Communication Layer |
-| Git | Version Control |
-| GitHub | Repository Hosting |
 
----
 
 #  System Architecture
+
 
 <p align="center">
   <img src="assets/system_architecture.png" width="100%">
 </p>
 
----
 
 
 #  Project Workflow
@@ -155,8 +134,6 @@ The project was designed with a modular architecture so that additional business
 
 Initial production workflow before execution.
 
----
-
 ## 2️⃣ Lead Submission Portal
 
 <p align="center">
@@ -165,7 +142,6 @@ Initial production workflow before execution.
 
 Professional web-based business lead submission interface.
 
----
 
 ## 3️⃣ AI Processing Screen
 
@@ -175,7 +151,7 @@ Professional web-based business lead submission interface.
 
 Animated processing page displayed while the workflow executes.
 
----
+
 
 ## 4️⃣ Submission Success
 
@@ -185,7 +161,7 @@ Animated processing page displayed while the workflow executes.
 
 Confirmation page displaying the Lead ID and submission details.
 
----
+
 
 ## 5️⃣ Complete n8n Workflow
 
@@ -195,7 +171,6 @@ Confirmation page displaying the Lead ID and submission details.
 
 Complete production automation workflow developed in n8n.
 
----
 
 ## 6️⃣ AI Research Agent
 
@@ -205,7 +180,7 @@ Complete production automation workflow developed in n8n.
 
 AI-powered business analysis using Ollama Llama 3.2.
 
----
+
 
 ## 7️⃣ SQLite Database
 
@@ -215,7 +190,7 @@ AI-powered business analysis using Ollama Llama 3.2.
 
 Persistent storage of processed business leads.
 
----
+
 
 ## 8️⃣ Business Dashboard
 
@@ -225,7 +200,7 @@ Persistent storage of processed business leads.
 
 Interactive dashboard displaying business KPIs.
 
----
+
 
 ## 9️⃣ Latest Leads
 
@@ -235,7 +210,7 @@ Interactive dashboard displaying business KPIs.
 
 Latest processed leads displayed inside the dashboard.
 
----
+
 
 ## 🔟 Business Analytics
 
@@ -245,7 +220,7 @@ Latest processed leads displayed inside the dashboard.
 
 Charts visualizing lead distribution and business insights.
 
----
+
 
 ## 1️⃣1️⃣ Reporting Module
 
@@ -255,7 +230,7 @@ Charts visualizing lead distribution and business insights.
 
 Business reports generated from stored lead data.
 
----
+
 
 ## 1️⃣2️⃣ Team Notification
 
@@ -265,7 +240,7 @@ Business reports generated from stored lead data.
 
 Automated internal email notification sent to the business team.
 
----
+
 
 ## 1️⃣3️⃣ Customer Confirmation
 
@@ -275,7 +250,7 @@ Automated internal email notification sent to the business team.
 
 Professional confirmation email automatically sent to the customer.
 
----
+
 
 ##  Successful Workflow Execution
 
@@ -285,7 +260,7 @@ Professional confirmation email automatically sent to the customer.
 
 Final successful execution of the complete AI Automation Pipeline.
 
----
+
 
 #  Installation Guide
 
@@ -299,7 +274,7 @@ git clone https://github.com/your-username/intelligent-ai-lead-intelligence-plat
 cd intelligent-ai-lead-intelligence-platform
 ```
 
----
+
 
 ## 2. Create a Virtual Environment
 
@@ -307,7 +282,7 @@ cd intelligent-ai-lead-intelligence-platform
 python -m venv venv
 ```
 
----
+
 
 ## 3. Activate the Virtual Environment
 
@@ -323,7 +298,7 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
----
+
 
 ## 4. Install Dependencies
 
@@ -331,7 +306,7 @@ source venv/bin/activate
 pip install -r api/requirements.txt
 ```
 
----
+
 
 ## 5. Start Ollama
 
@@ -345,7 +320,7 @@ Ensure the **Llama 3.2** model is installed:
 ollama run llama3.2
 ```
 
----
+
 
 ## 6. Start the Flask Application
 
@@ -360,7 +335,7 @@ The application will be available at:
 http://localhost:5000
 ```
 
----
+
 
 ## 7. Start n8n
 
@@ -370,7 +345,7 @@ n8n start
 
 Import the provided workflow and activate it.
 
----
+
 
 ## 8. Access the Application
 
@@ -386,7 +361,7 @@ http://localhost:5000
 http://localhost:5000/dashboard
 ```
 
----
+
 
 #  Workflow Explanation
 
@@ -460,29 +435,8 @@ Cloud Practitioner | AI Automation Engineering Learner | Cloud Security Enthusia
 
 AI Automation Engineering
 
-
----
-
 Connect with me on LinkedIn to follow my AI Automation Engineering learning journey and future projects.
 
----
-
-#  License
-
-This project is licensed under the **MIT License**.
-
-You are free to:
-
-- Use
-- Modify
-- Learn from
-- Share
-
-the project while retaining proper attribution.
-
-For complete license information, refer to the **LICENSE** file included in this repository.
-
----
 
 #  Acknowledgements
 
