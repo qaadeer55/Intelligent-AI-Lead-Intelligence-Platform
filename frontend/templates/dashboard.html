@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Lead Intelligence Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Lead Intelligence Dashboard</h1>
+
+    <!-- ========================= -->
+    <!-- Dashboard Cards -->
+    <!-- ========================= -->
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Leads</h3>
+            <h2>{{ dashboard.total_leads }}</h2>
+        </div>
+
+        <div class="card">
+            <h3>High Priority</h3>
+            <h2>{{ dashboard.high_priority }}</h2>
+        </div>
+
+        <div class="card">
+            <h3>Medium Priority</h3>
+            <h2>{{ dashboard.medium_priority }}</h2>
+        </div>
+
+        <div class="card">
+            <h3>Low Priority</h3>
+            <h2>{{ dashboard.low_priority }}</h2>
+        </div>
+
+        <div class="card">
+            <h3>AI Processed</h3>
+            <h2>{{ dashboard.ai_processed }}</h2>
+        </div>
+
+        <div class="card">
+            <h3>Average Score</h3>
+            <h2>{{ dashboard.average_priority }}</h2>
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- Dashboard Controls -->
+    <!-- ========================= -->
+
+    <section class="dashboard-controls">
+
+        <input
+            type="text"
+            id="searchBox"
+            placeholder="Search Company..."
+        >
+
+        <select id="priorityFilter">
+
+            <option value="">All Priorities</option>
+
+            <option>High</option>
+
+            <option>Medium</option>
+
+            <option>Low</option>
+
+        </select>
+
+        <button id="refreshBtn">
+
+            Refresh Dashboard
+
+        </button>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Latest Leads Table -->
+    <!-- ========================= -->
+
+    <section class="table-section">
+
+        <div class="table-header">
+
+            <h2>Latest Business Leads</h2>
+
+        </div>
+
+        <div class="table-container">
+
+            <table id="leadTable">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Lead ID</th>
+                        <th>Company</th>
+                        <th>Requested Service</th>
+                        <th>Priority</th>
+                        <th>Lead Quality</th>
+                        <th>AI Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="leadTableBody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Dashboard Charts -->
+    <!-- ========================= -->
+
+    <section class="charts-section">
+
+        <div class="chart-card">
+
+            <h3>Category Distribution</h3>
+
+            <canvas id="categoryChart"></canvas>
+
+        </div>
+
+        <div class="chart-card">
+
+            <h3>Priority Distribution</h3>
+
+            <canvas id="priorityChart"></canvas>
+
+        </div>
+
+        <div class="chart-card">
+
+            <h3>Country Distribution</h3>
+
+            <canvas id="countryChart"></canvas>
+
+        </div>
+
+    </section>
+
+</div>
+
+<section class="reports-section">
+
+    <h2>Business Reports</h2>
+
+    <div class="report-grid">
+
+        <div class="report-card">
+
+            <h3>Lead Summary</h3>
+
+            <div id="leadSummary"></div>
+
+        </div>
+
+        <div class="report-card">
+
+            <h3>Category Analytics</h3>
+
+            <div id="categoryAnalytics"></div>
+
+        </div>
+
+        <div class="report-card">
+
+            <h3>Priority Analytics</h3>
+
+            <div id="priorityAnalytics"></div>
+
+        </div>
+
+        <div class="report-card">
+
+            <h3>Workflow Metrics</h3>
+
+            <div id="workflowMetrics"></div>
+
+        </div>
+
+        <div class="report-card">
+
+            <h3>Activity History</h3>
+
+            <div id="activityHistory"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Scripts -->
+<!-- ========================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lead Submitted Successfully</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="success-container">
+
+<div class="success-icon">
+✓
+</div>
+
+<h1>Lead Submitted Successfully</h1>
+
+<p class="message">
+Your business request has been received and forwarded to our AI Automation Platform.
+</p>
+
+<div class="card">
+
+<div class="row">
+<span>Lead ID</span>
+<strong>{{ lead_id }}</strong>
+</div>
+
+<div class="row">
+<span>Submission Time</span>
+<strong>{{ submitted_at }}</strong>
+</div>
+
+<div class="row">
+<span>Status</span>
+<strong class="status">
+Processing by AI Workflow
+</strong>
+</div>
+
+</div>
+
+<a href="/" class="button">
+
+Submit Another Lead
+
+</a>
+
+</div>
+
+</body>
+
+</html>

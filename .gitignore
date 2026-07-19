@@ -1,0 +1,51 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env
+.env.*
+
+# SQLite
+*.db
+*.sqlite3
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# OS Files
+.DS_Store
+
+# Bytecode
+*.pyo
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Secrets
+config.py
+secret.py
+credentials.json
+
+# Ignore Python compiled files
+*.pyc

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Lead Submission Portal</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Automation Lead Submission</h1>
+
+<form action="/submit" method="POST">
+
+<label>Company Name</label>
+<input type="text" name="company_name" required>
+
+<label>Contact Person</label>
+<input type="text" name="contact_person" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Phone</label>
+<input type="text" name="phone" required>
+
+<label>Industry</label>
+
+<select name="industry">
+
+<option>Healthcare</option>
+<option>Finance</option>
+<option>Logistics</option>
+<option>Education</option>
+<option>Retail</option>
+
+</select>
+
+<label>Country</label>
+
+<select name="country">
+
+<option>Pakistan</option>
+<option>UAE</option>
+<option>Saudi Arabia</option>
+<option>Qatar</option>
+
+</select>
+
+<label>Company Size</label>
+
+<input type="number" name="company_size">
+
+<label>Requested Service</label>
+
+<select name="requested_service">
+
+<option>Cloud Migration</option>
+<option>AI Workflow Automation</option>
+<option>Cloud Security</option>
+<option>DevOps Automation</option>
+
+</select>
+
+<label>Project Description</label>
+
+<textarea name="project_description"></textarea>
+
+<label>Estimated Budget</label>
+
+<input type="number" name="estimated_budget">
+
+<label>Preferred Cloud</label>
+
+<select name="preferred_cloud">
+
+<option>AWS</option>
+<option>Azure</option>
+<option>Google Cloud</option>
+
+</select>
+
+<label>Lead Source</label>
+
+<select name="lead_source">
+
+<option>Website</option>
+<option>LinkedIn</option>
+<option>Referral</option>
+
+</select>
+
+<button type="submit">
+
+Submit Lead
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
