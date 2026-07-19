@@ -430,7 +430,9 @@ Every processed lead follows the same standardized execution path, ensuring cons
 **Abdul Qadeer**
 
 Cloud Practitioner | AI Automation Engineering Learner | Cloud Security Enthusiast
+
 Connect with me on LinkedIn to follow my AI Automation Engineering learning journey and future projects.
+
 This project was developed as part of my **AI Automation Engineering** learning journey with the objective of gaining practical experience in building production-style automation systems.
 
 ---
